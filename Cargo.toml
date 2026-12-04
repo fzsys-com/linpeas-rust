@@ -1,0 +1,21 @@
+[package]
+name = "linpeas-rust"
+version = "0.1.0"
+edition = "2021"
+description = "Linux privilege escalation enumeration in Rust — port of linPEAS (Python)"
+license = "MIT"
+keywords = ["s, e, c, u, r, i, t, y, ,,  , p, r, i, v, i, l, e, g, e, -, e, s, c, a, l, a, t, i, o, n, ,,  , l, i, n, u, x, ,,  , e, n, u, m, e, r, a, t, i, o, n, ,,  , l, i, n, p, e, a, s"]
+categories = ["development-tools, command-line-utilities"]
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.12", features = ["json", "gzip"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+regex = "1"
+anyhow = "1"
+futures = "0.3"
+
+[dev-dependencies]
+tokio-test = "0.4"
